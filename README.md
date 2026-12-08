@@ -12,4 +12,4 @@ Open **Plugins → Available** in N.I.N.A. and select **Unphased Nights** when l
 
 Download the versioned **`UnphasedNina.<version>-source.zip`** asset from the same release as your installer. It includes the source used to build the plugin, its build configuration, and the licence notices. The snapshot is released under the [Mozilla Public License 2.0](LICENSE.txt).
 
-To build the source on Windows, install the .NET SDK specified by `global.json`, then run `dotnet build UnphasedNina.slnx -c Release` from the extracted source directory.
+To build the source on Windows, install the .NET SDK specified by `global.json`, then run `dotnet build src/UnphasedNina/UnphasedNina.csproj -c Release` from the extracted source directory.
